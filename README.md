@@ -48,41 +48,6 @@ penetration-testing/  detection-engineering/  honeypots/  malware-behavior/  dns
   </tr>
 </table>
 
-## 🚀 Currently
-
-- 🔥 Building **[KaliWall](https://github.com/kalidada18/KaliWall)**: real-time dashboard, CLI, GeoIP telemetry, VirusTotal threat intel and a DPI pipeline on top of Linux firewalling.
-- 🧪 Running a public **100 Days of Offensive Security** challenge: one commit a day, a phased curriculum, a self-built lab.
-- 🔬 Researching honeypots, malware behavior, DNS attacks, wireless security and network defense.
-
-## 🧩 Featured work
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/kalidada18/KaliWall">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=kalidada18&amp;repo=KaliWall&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=22D3EE&amp;icon_color=22D3EE" alt="KaliWall" width="100%">
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/kalidada18/Integration-of-Open-Source-Security-Tools-for-a-Unified-SOC-Framework">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=kalidada18&amp;repo=Integration-of-Open-Source-Security-Tools-for-a-Unified-SOC-Framework&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=22D3EE&amp;icon_color=22D3EE" alt="Unified SOC Framework" width="100%">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/kalidada18/honeypot-java">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=kalidada18&amp;repo=honeypot-java&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=22D3EE&amp;icon_color=22D3EE" alt="Honeypot Java" width="100%">
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/kalidada18/ghostimplant">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=kalidada18&amp;repo=ghostimplant&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0B1220&amp;title_color=22D3EE&amp;icon_color=22D3EE" alt="Ghostimplant" width="100%">
-      </a>
-    </td>
-  </tr>
-</table>
-
 > [!IMPORTANT]
 > **Ethics first.** Every offensive security repository here is for authorized testing, isolated labs and education only.
 
@@ -158,11 +123,7 @@ flowchart LR
   <img src="https://img.shields.io/badge/Shuffle_SOAR-0B1220?style=flat-square" alt="Shuffle SOAR">
 </p>
 
-## 📊 Activity
-
-<details>
-<summary><strong>GitHub stats and contribution graph</strong></summary>
-<br>
+## 📊 GitHub stats
 
 <p align="center">
   <picture>
@@ -182,8 +143,6 @@ flowchart LR
     <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/kalidada18/kalidada18/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
-
-</details>
 
 <br>
 
