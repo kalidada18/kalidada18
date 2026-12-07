@@ -9,6 +9,23 @@
 - 🌐 Portfolio: [sujallamichhane.com.np](https://sujallamichhane.com.np/)
 - ⚡ Fun fact: every offensive repo here is for authorized testing, isolated labs and education only
 
+<h3 align="left">Projects:</h3>
+
+<h4>🏆 Major project</h4>
+
+- **[Integration of Open-Source Security Tools for a Unified SOC Framework](https://github.com/kalidada18/Integration-of-Open-Source-Security-Tools-for-a-Unified-SOC-Framework)**: final-year team project (B.Sc. CS, Cybersecurity & Networking). Detection → enrichment → automated blocking → case handling using pfSense, Suricata, Wazuh, Shuffle SOAR, MISP and TheHive.
+
+<h4>🎓 Minor project</h4>
+
+- **[Multi-Layer Security Integration Based on SIEM Solutions](https://github.com/kalidada18/Multi-Layer-Security-Integration-Based-on-SIEM-Solutions)**: defense-in-depth with Wazuh, Suricata and pfSense against Juice Shop attacks.
+
+<h4>🧪 Small projects</h4>
+
+- **[sophos-xg-firewall-lab](https://github.com/kalidada18/sophos-xg-firewall-lab)**: Sophos XG firewall lab
+- **[cisco-umbrella-wireshark-lab](https://github.com/kalidada18/cisco-umbrella-wireshark-lab)**: Cisco Umbrella lab with Wireshark traffic analysis
+- **[iscsi-setup-mini-project](https://github.com/kalidada18/iscsi-setup-mini-project)**: iSCSI storage setup
+- **[windows-server-2022-san-failover-cluster](https://github.com/kalidada18/windows-server-2022-san-failover-cluster)**: Windows Server 2022 failover cluster on SAN storage
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/kalidada18" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="kalidada18" height="30" width="40" /></a>
