@@ -2,7 +2,7 @@
 
 # Sujal Lamichhane
 
-**SOC Analyst · Certified Ethical Hacker · Offensive security learner · Tool builder**
+**SOC Analyst · Certified Ethical Hacker · Security Researcher · Purple Teaming**
 
 *Simulate it. Detect it. Defend it.*
 
